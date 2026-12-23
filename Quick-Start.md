@@ -35,3 +35,22 @@ Bazzite建議採用「Fedora Media Writer」（Fedora官方的寫入工具），
 **敬請留意：請使用可信的搜尋引擎搜尋 Ventoy。[https://www.ventoy.net/cn/](https://www.ventoy.net/cn/) 是唯一官方網站。請勿從第三方軟件站下載，以免夾帶惡意程式。**
 
 若你使用的搜尋引擎將第三方軟件站排在官方網站之前，請手動確認網址是否為 ventoy.net。
+
+
+之後，跟蹤指示預備一個用量達16GB以上的USB手指，插入你的電腦。
+
+然後**解壓縮**你的Ventoy檔案，啟動（執行）**Ventoy2Disk.exe**，並按以下畫面指示安裝。
+
+![alt](https://www.ventoy.net/static/img/ventoy2disk_cn.png)
+
+**重要提示：請務必檢查要安裝Ventoy的USB是否有重要資料——此操作不可逆轉！**
+
+### 安裝完成後的操作 
+
+Ventoy 安裝完成後，USB 會被分為兩個分區：一個是 Ventoy 引導分區（約 32MB），另一個是 資料分區（剩餘空間，即容量最大的分區）。你只需要將 ISO 檔案複製到資料分區即可。
+
+|操作步驟|內容|
+|------|------|
+|1：插入USB並等待掛載|在 Windows 的檔案總管中，應看到一個新的磁碟機（標籤可能為 Ventoy 或 VTOYEFI）|
+|2：複製 ISO|將 Bazzite 的 ISO 檔案（或其他 Linux ISO）直接拖曳到該磁碟機的最大容量分區（**請勿塞入**有其他檔案的分區，必須是空白的）|
+|3：安全移除USB|在 Windows 的檔案總管內，將已複製ISO的分區按下「安全移除」或適用按鈕（或者從你的「加速球」（僅適用於已安裝國產防毒軟件的電腦）安全移除U盤），取消掛載，才能移除USB手指|
